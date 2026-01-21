@@ -40,7 +40,8 @@ function App() {
   // Render
   return (
     <>
-      <h1>Proyecto 5 – Música Chilena</h1>
+      <h1>Proyecto 5 – Buscador de Artistas Musicales</h1>
+      <p>Explora información de artistas usando una API pública</p>
 
       <ArtistCounter total={artists.length} />
 
