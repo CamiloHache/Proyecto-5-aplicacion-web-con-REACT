@@ -3,7 +3,7 @@ import ArtistList from "./components/ArtistList";
 import ArtistCounter from "./components/ArtistCounter";
 
 function App() {
-  // 1️⃣ Estados
+  // Estados
   const [showArtists, setShowArtists] = useState(false);
   const [artists, setArtists] = useState([]);
   const [search, setSearch] = useState("");
@@ -12,7 +12,7 @@ function App() {
 
 
 
-  // 2️⃣ Fetch a la API (esto va AQUÍ, dentro del componente)
+  // Fetch a la API (esto va AQUÍ, dentro del componente)
   useEffect(() => {
     fetch("https://www.theaudiodb.com/api/v1/json/2/search.php?s=Metallica")
       .then((response) => {
@@ -37,7 +37,7 @@ function App() {
     artist.strArtist.toLowerCase().includes(search.toLowerCase())
   );
   
-  // 3️⃣ Render
+  // Render
   return (
     <>
       <h1>Proyecto 5 – Música Chilena</h1>
